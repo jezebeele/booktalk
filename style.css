@@ -1,0 +1,192 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F5F5DC;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #4a3f35;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #fdf6e3;
+  text-decoration: none;
+}
+
+h2 {
+  color: #800020;
+  margin: 20px;
+}
+
+main {
+  padding: 1rem;
+}
+
+.toggle-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  margin: 5px 0;
+  background: #800020;
+  color: white;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.toggle-btn:hover {
+  background: #a52a2a;
+}
+
+.lista {
+  margin: 20px 0;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.libro {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.libro img {
+  width: 80px;
+  height: auto;
+  margin-right: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.libro p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.oculto {
+  display: none;
+}
+.carrusel-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.carrusel {
+  display: flex;               
+  flex-wrap: nowrap;           /* evita que los items bajen a otra línea */
+  overflow-x: auto;            
+  gap: 15px;                   /* espacio razonable entre portadas */
+  padding: 10px;
+  scroll-snap-type: x mandatory; /* efecto de “enganche” */
+  scroll-behavior: smooth;     /* movimiento suave al usar botones */
+}
+
+.carrusel::-webkit-scrollbar {
+  height: 8px;
+}
+
+.carrusel::-webkit-scrollbar-thumb {
+  background: #800020;
+  border-radius: 4px;
+}
+
+.item {
+  flex: 0 0 auto;              /* cada item mantiene su tamaño */
+  width: 150px;                /* tamaño fijo de cada portada */
+  text-align: center;
+  scroll-snap-align: start;
+}
+
+.item img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.item p {
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.prev, .next {
+  background: #800020;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+/* Ocultar listas por defecto */
+.lista.oculto {
+  display: none;
+}
+
+/* Cuando se despliegan, se ven como carrusel horizontal */
+.lista {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 10px;
+  scroll-snap-type: x mandatory;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff8f0;
+}
+
+.lista .item {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  text-align: center;
+}
+
+.lista img {
+  width: 150px;
+  border-radius: 8px;
+}
+
+/* Ajustes para móviles */
+@media (max-width: 600px) {
+  header nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header nav a {
+    margin: 5px 0;
+    font-size: 14px;
+  }
+
+  h2, h3 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .carrusel img, .lista img {
+    width: 100px; /* imágenes más pequeñas */
+  }
+
+  .item p {
+    font-size: 12px;
+  }
+
+  form input, form textarea, form button {
+    width: 100%; /* formularios ocupan todo el ancho */
+    font-size: 14px;
+  }
+

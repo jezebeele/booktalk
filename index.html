@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booktalk 🦉</title>
+  <link rel="icon" type="image/png" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <img src="encabezado.png" alt="Banner Booktalk" class="banner">
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="explorar.html">Explorar</a>
+  <a href="perfil.html">Mi perfil</a>
+</nav>
+  </header>
+
+  <main>
+<main>
+  <section id="inicio">
+    <h2> Bienvenido! </h2>
+  </section>
+
+  <section id="explorar" style="display:none;">
+    <h2>Explorar libros</h2>
+  </section>
+
+  <section id="perfil" style="display:none;">
+    <h2>Mi perfil</h2>
+  </section>
+</main>
+
+  <main id="listas">
+ <h2>Listas de lectura</h2>
+<button class="toggle-btn" onclick="toggleLista('clasicos')">Clásicos</button>
+    <section id="clasicos" class="lista oculto">
+      <div class="libro">
+    <section id="feed">
+    <img src="donquijote.jpg" alt="Don Quijote de la Mancha">
+    <p>Don Quijote de la Mancha – Cervantes</p>
+  </div>
+  <div class="libro">
+    <img src="odisea.jpg" alt="La Odisea">
+    <p>La Odisea – Homero</p>
+  </div>
+  <div class="libro">
+    <img src="orgullo.jpg" alt="Orgullo y prejuicio">
+    <p>Orgullo y prejuicio – Jane Austen</p>
+  </div>
+  <div class="libro">
+    <img src="hamlet.jpg" alt="Hamlet">
+    <p>Hamlet – William Shakespeare</p>
+  </div>
+  <div class="libro">
+    <img src="divina_comedia.jpg" alt="La Divina Comedia">
+    <p>La Divina Comedia – Dante Alighieri</p>
+  </div>
+  <div class="libro">
+    <img src="madame_bovary.jpg" alt="Madame Bovary">
+    <p>Madame Bovary – Gustave Flaubert</p>
+  </div>
+  <div class="libro">
+    <img src="moby_dick.jpg" alt="Moby Dick">
+    <p>Moby Dick – Herman Melville</p>
+  </div>
+  <div class="libro">
+    <img src="guerra_paz.jpg" alt="Guerra y Paz">
+    <p>Guerra y Paz – León Tolstói</p>
+  </div>
+  <div class="libro">
+    <img src="crimen_castigo.jpg" alt="Crimen y Castigo">
+    <p>Crimen y Castigo – Fiódor Dostoievski</p>
+  </div>
+  <div class="libro">
+    <img src="frankesnstein.jpg" alt="Frankenstein">
+    <p>Frankenstein – Mary Shelley</p>
+  </div>
+</section>
+
+<button class="toggle-btn" onclick="toggleLista('latinas')">Autoras latinoamericanas</button>
+    <section id="latinas" class="lista oculto">
+      <div class="libro">
+      <div class="libro"><img src="allende.jpg"><p>La casa de los espíritus – Isabel Allende</p></div>
+      <div class="libro"><img src="garro.jpg"><p>Los recuerdos del porvenir – Elena Garro</p></div>
+      <div class="libro"><img src="restrepo.jpg"><p>Delirio – Laura Restrepo</p></div>
+      <div class="libro"><img src="mistral.jpg"><p>Ternura – Gabriela Mistral</p></div>
+      <div class="libro"><img src="pizarnik.jpg"><p>Árbol de Diana – Alejandra Pizarnik</p></div>
+      <div class="libro"><img src="valenzuela.jpg"><p>Cola de lagartija – Luisa Valenzuela</p></div>
+      <div class="libro"><img src="castellanos.jpg"><p>Balún Canán – Rosario Castellanos</p></div>
+      <div class="libro"><img src="sorjuana.jpg"><p>Poemas – Sor Juana Inés de la Cruz</p></div>
+      <div class="libro"><img src="belli.jpg"><p>La mujer habitada – Gioconda Belli</p></div>
+    </section>
+
+<h2>Best Sellers 2025</h2>
+<div class="carrusel-container">
+  <button class="prev" onclick="scrollCarrusel('carruselBest',-1)">◀</button>
+  <div class="carrusel" id="carruselBest">
+    <div class="item"><img src="housemaid.jpg"><p>The Housemaid</p></div>
+    <div class="item"><img src="iron_flame.jpg"><p>Iron Flame</p></div>
+    <div class="item"><img src="fourth_wing.jpg"><p>Fourth Wing</p></div>
+    <div class="item"><img src="atomic_habits.jpg"><p>Atomic Habits</p></div>
+    <div class="item"><img src="lessons_in_chemistry.jpg"><p>Lessons in Chemistry</p></div>
+    <div class="item"><img src="verity.jpg"><p>Verity</p></div>
+    <div class="item"><img src="it_ends_with_us.jpg"><p>It Ends With Us</p></div>
+    <div class="item"><img src="it_starts_with_us.jpg"><p>It Starts With Us</p></div>
+    <div class="item"><img src="the_wager.jpg"><p>The Wager</p></div>
+    <div class="item"><img src="the_covenant_of_water.jpg"><p>The Covenant of Water</p></div>
+  </div>
+  <button class="next" onclick="scrollCarrusel('carruselBest',1)">▶</button>
+</div>
+
+    <h2>Novedades</h2>
+    <div class="carrusel-container">
+      <button class="prev" onclick="scrollCarrusel('carruselNovedades',-1)">◀</button>
+      <div class="carrusel" id="carruselNovedades">
+        <div class="item"><img src="lincoln_highway.jpg"><p>The Lincoln Highway</p></div>
+        <div class="item"><img src="project_hail_mary.jpg"><p>Proyecto Hail Mary</p></div>
+        <div class="item"><img src="lessons_in_chemistry.jpg"><p>Lecciones de química</p></div>
+        <div class="item"><img src="tomorrow_tomorrow.jpg"><p>Mañana, y mañana, y mañana</p></div>
+        <div class="item"><img src="night_circus.jpg"><p>El circo de la noche</p></div>
+        <div class="item"><img src="cloud_cuckoo_land.jpg"><p>Cloud Cuckoo Land</p></div>
+        <div class="item"><img src="kentukis.jpg"><p>Kentukis</p></div>
+        <div class="item"><img src="siete_casas_francia.jpg"><p>Siete casas en Francia</p></div>
+      </div>
+      <button class="next" onclick="scrollCarrusel('carruselNovedades',1)">▶</button>
+    </div>
+  </main>
+
+      <h2>Últimas reseñas</h2>
+      <div class="review">
+        <h3>El Principito</h3>
+        <p><strong>Usuario:</strong> Ana</p>
+        <p>"Un libro que me recuerda la importancia de ver con el corazón."</p>
+      </div>
+      <div class="review">
+        <h3>Cien años de soledad</h3>
+        <p><strong>Usuario:</strong> Carlos</p>
+        <p>"Una obra mágica que mezcla realidad y fantasía."</p>
+      </div>
+    </section>
+
+    <section id="add-review">
+      <h2>Agrega tu reseña</h2>
+      <form id="reviewForm">
+        <input type="text" id="bookTitle" placeholder="Título del libro" required>
+        <input type="text" id="userName" placeholder="Tu nombre" required>
+        <textarea id="userReview" placeholder="Escribe tu reseña..." required></textarea>
+        <button type="submit">Publicar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Booktalk Beta © 2025 🦉</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
